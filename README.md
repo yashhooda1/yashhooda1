@@ -112,10 +112,10 @@ Real-time streaming pipeline ingesting NOAA METAR surface observations from ever
 
 <div align="center">
 
-<img height="270" src="https://www.yashhooda.ai/api/gh-stats?card=stats" />
-<img height="270" src="https://www.yashhooda.ai/api/gh-stats?card=langs" />
+<img height="270" src="https://www.yashhooda.ai/api/gh-stats?card=stats&v=2" />
+<img height="270" src="https://www.yashhooda.ai/api/gh-stats?card=langs&v=2" />
 
-<img width="98%" src="https://www.yashhooda.ai/api/gh-stats?card=graph" />
+<img width="98%" src="https://www.yashhooda.ai/api/gh-stats?card=graph&v=2" />
 
 </div>
 
